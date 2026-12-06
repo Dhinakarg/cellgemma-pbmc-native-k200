@@ -1,0 +1,21 @@
+{"ct": "B cells", "drug": "Alvocidib", "n_pred": 88, "ad_overlap": 0.21, "ad_sign": 0.7619047619047619, "bl_overlap": 0.29, "bl_sign": 0.7931034482758621}
+{"ct": "B cells", "drug": "LDN 193189", "n_pred": 100, "ad_overlap": 0.43, "ad_sign": 0.9767441860465116, "bl_overlap": 0.5, "bl_sign": 0.5}
+{"ct": "Myeloid cells", "drug": "Alvocidib", "n_pred": 100, "ad_overlap": 0.18, "ad_sign": 0.8888888888888888, "bl_overlap": 0.31, "bl_sign": 0.4838709677419355}
+{"ct": "Myeloid cells", "drug": "Penfluridol", "n_pred": 100, "ad_overlap": 0.36, "ad_sign": 1.0, "bl_overlap": 0.44, "bl_sign": 0.5909090909090909}
+{"ct": "NK cells", "drug": "Alvocidib", "n_pred": 100, "ad_overlap": 0.07, "ad_sign": 0.7142857142857143, "bl_overlap": 0.13, "bl_sign": 0.6153846153846154}
+{"ct": "NK cells", "drug": "BI-D1870", "n_pred": 100, "ad_overlap": 0.43, "ad_sign": 1.0, "bl_overlap": 0.48, "bl_sign": 0.5833333333333334}
+{"ct": "NK cells", "drug": "Buspirone", "n_pred": 82, "ad_overlap": 0.32, "ad_sign": 0.03125, "bl_overlap": 0.46, "bl_sign": 0.6521739130434783}
+{"ct": "NK cells", "drug": "GO-6976", "n_pred": 100, "ad_overlap": 0.57, "ad_sign": 1.0, "bl_overlap": 0.42, "bl_sign": 0.5714285714285714}
+{"ct": "T cells CD4+", "drug": "Alogliptin", "n_pred": 100, "ad_overlap": 0.39, "ad_sign": 0.5897435897435898, "bl_overlap": 0.51, "bl_sign": 0.8823529411764706}
+{"ct": "T cells CD4+", "drug": "Alvocidib", "n_pred": 83, "ad_overlap": 0.05, "ad_sign": 0.4, "bl_overlap": 0.11, "bl_sign": 0.45454545454545453}
+{"ct": "T cells CD4+", "drug": "BI-D1870", "n_pred": 100, "ad_overlap": 0.79, "ad_sign": 0.012658227848101266, "bl_overlap": 0.6, "bl_sign": 0.26666666666666666}
+{"ct": "T cells CD4+", "drug": "Buspirone", "n_pred": 100, "ad_overlap": 0.39, "ad_sign": 0.9230769230769231, "bl_overlap": 0.4, "bl_sign": 0.525}
+{"ct": "T cells CD8+", "drug": "Alogliptin", "n_pred": 100, "ad_overlap": 0.12, "ad_sign": 0.6666666666666666, "bl_overlap": 0.41, "bl_sign": 0.7804878048780488}
+{"ct": "T cells CD8+", "drug": "BI-D1870", "n_pred": 100, "ad_overlap": 0.34, "ad_sign": 0.0, "bl_overlap": 0.3, "bl_sign": 0.8666666666666667}
+{"ct": "T cells CD8+", "drug": "Buspirone", "n_pred": 100, "ad_overlap": 0.34, "ad_sign": 1.0, "bl_overlap": 0.4, "bl_sign": 0.675}
+{"ct": "T cells CD8+", "drug": "GO-6976", "n_pred": 100, "ad_overlap": 0.02, "ad_sign": 0.5, "bl_overlap": 0.15, "bl_sign": 0.4}
+{"ct": "T regulatory cells", "drug": "Alvocidib", "n_pred": 100, "ad_overlap": 0.15, "ad_sign": 1.0, "bl_overlap": 0.28, "bl_sign": 0.5357142857142857}
+{"ct": "T regulatory cells", "drug": "BI-D1870", "n_pred": 100, "ad_overlap": 0.38, "ad_sign": 0.0, "bl_overlap": 0.32, "bl_sign": 0.59375}
+{"ct": "T regulatory cells", "drug": "Buspirone", "n_pred": 100, "ad_overlap": 0.08, "ad_sign": 0.5, "bl_overlap": 0.26, "bl_sign": 0.46153846153846156}
+{"ct": "T regulatory cells", "drug": "GO-6976", "n_pred": 100, "ad_overlap": 0.39, "ad_sign": 0.05128205128205128, "bl_overlap": 0.36, "bl_sign": 0.7222222222222222}
+
